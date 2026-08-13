@@ -1,4 +1,4 @@
-# Hi, I'm drummer475-94 👋
+# Hi, I'm drummer475-94 
 
 ## **IT Support | SOC Tier 1 & IAM | AI Agentic Workflows**
 
@@ -18,13 +18,13 @@
 
 I build and test portfolio projects across **IT systems administration**, **SOC Tier 1 incident triage and IAM review**, and **AI-assisted security automation (MCP)**.
 
-- 🛠️ **IT Systems Administration**: Built tested PowerShell and Python projects for Active Directory / Entra ID identity lifecycle patterns, GPO audits, and automated ITSM rollback risk scoring.
-- 🛡️ **Cybersecurity Ops & IAM**: Portfolio projects demonstrate multi-source security log parsing (Windows EVTX, AWS CloudTrail, Syslog), MITRE ATT&CK mapping, legacy NIST SP 800-61 Rev. 2-style workflows, and example least-privilege review logic.
-- 🤖 **AI Agentic Workflows**: Built an MCP tool-calling security-triage lab that uses VirusTotal, AbuseIPDB, and AlienVault OTX adapters to produce structured, inspectable alert assessments.
+-  **IT Systems Administration**: Built tested PowerShell and Python projects for Active Directory / Entra ID identity lifecycle patterns, GPO audits, and automated ITSM rollback risk scoring.
+-  **Cybersecurity Ops & IAM**: Portfolio projects demonstrate multi-source security log parsing (Windows EVTX, AWS CloudTrail, Syslog), MITRE ATT&CK mapping, legacy NIST SP 800-61 Rev. 2-style workflows, and example least-privilege review logic.
+-  **AI Agentic Workflows**: Built an MCP tool-calling security-triage lab that uses VirusTotal, AbuseIPDB, and AlienVault OTX adapters to produce structured, inspectable alert assessments.
 
 ---
 
-## 📊 Technical Skills Matrix
+##  Technical Skills Matrix
 
 | IT Support & Systems Admin | Cybersecurity SOC & IAM | AI Agents & Software Engineering |
 | :--- | :--- | :--- |
@@ -34,26 +34,26 @@ I build and test portfolio projects across **IT systems administration**, **SOC 
 
 ---
 
-## 🚀 Featured Engineering Showcase
+##  Featured Engineering Showcase
 
 Below are six core operational lab repositories demonstrating end-to-end technical depth across IT Automation, SOC Operations, IAM Compliance, and AI Engineering:
 
 | Repository | Primary Focus | Core Architecture & Key Features | Stack & Tools | Status / Metrics |
 | :--- | :--- | :--- | :--- | :--- |
-| 🤖 [**`secops-agent-triage`**](https://github.com/drummer475-94/secops-agent-triage) | **AI Agentic Workflows / SOC Tier 1** | MCP security-triage lab that ingests alert payloads, uses threat-intelligence adapters (VirusTotal, AbuseIPDB, AlienVault OTX), and produces inspectable reasoning and structured assessments. | Python 3.11, MCP SDK, pytest | **Verified coverage: 93.81%** |
-| ⚡ [**`it-ad-automator`**](https://github.com/drummer475-94/it-ad-automator) | **IT Support & Systems Admin** | PowerShell automation lab for identity-lifecycle patterns, GPO ACL audits, `cpassword` detection, and safe `-WhatIf` workflows. | PowerShell Core 7.x, Pester | **Verified command coverage: 90.00%** |
-| 🏰 [**`home-lab-blue-team`**](https://github.com/drummer475-94/home-lab-blue-team) | **SOC Tier 1 / Infrastructure** | Reference blueprint for an enterprise-simulated 5-subnet SOC lab with AD DS, Wazuh, Sysmon, and four detection use cases. | pfSense, Windows Server, Wazuh SIEM, Sysmon | **Verified: 29/29 documentation checks** |
-| 🔍 [**`signal-desk`**](https://github.com/drummer475-94/signal-desk) | **Cybersecurity SOC** | Browser-based incident-ops log parser for Windows EVTX/XML, AWS CloudTrail, and Syslog schemas with MITRE mapping and legacy Rev. 2-style reports. | JavaScript, HTML5, Node.js | **Verified line coverage: 98.63%** |
-| 🔑 [**`access-review-lab`**](https://github.com/drummer475-94/access-review-lab) | **Cybersecurity IAM** | IAM entitlement-review lab for Entra ID and Okta export schemas that flags example least-privilege and SoD risks against mapped controls. | JavaScript, HTML5, Node.js | **Verified line coverage: 99.09%** |
-| 🛠️ [**`change-impact-studio`**](https://github.com/drummer475-94/change-impact-studio) | **IT Support / ITSM Ops** | ITSM ticket-risk and rollback-planning lab for ServiceNow and Jira Service Management import formats. | JavaScript, HTML5, Node.js | **Verified line coverage: 97.74%** |
+|  [**`secops-agent-triage`**](https://github.com/drummer475-94/secops-agent-triage) | **AI Agentic Workflows / SOC Tier 1** | MCP security-triage lab that ingests alert payloads, uses threat-intelligence adapters (VirusTotal, AbuseIPDB, AlienVault OTX), and produces inspectable reasoning and structured assessments. | Python 3.11, MCP SDK, pytest | **Verified coverage: 93.81%** |
+|  [**`it-ad-automator`**](https://github.com/drummer475-94/it-ad-automator) | **IT Support & Systems Admin** | PowerShell automation lab for identity-lifecycle patterns, GPO ACL audits, `cpassword` detection, and safe `-WhatIf` workflows. | PowerShell Core 7.x, Pester | **Verified command coverage: 90.00%** |
+|  [**`home-lab-blue-team`**](https://github.com/drummer475-94/home-lab-blue-team) | **SOC Tier 1 / Infrastructure** | Reference blueprint for an enterprise-simulated 5-subnet SOC lab with AD DS, Wazuh, Sysmon, and four detection use cases. | pfSense, Windows Server, Wazuh SIEM, Sysmon | **Verified: 29/29 documentation checks** |
+|  [**`signal-desk`**](https://github.com/drummer475-94/signal-desk) | **Cybersecurity SOC** | Browser-based incident-ops log parser for Windows EVTX/XML, AWS CloudTrail, and Syslog schemas with MITRE mapping and legacy Rev. 2-style reports. | JavaScript, HTML5, Node.js | **Verified line coverage: 98.63%** |
+|  [**`access-review-lab`**](https://github.com/drummer475-94/access-review-lab) | **Cybersecurity IAM** | IAM entitlement-review lab for Entra ID and Okta export schemas that flags example least-privilege and SoD risks against mapped controls. | JavaScript, HTML5, Node.js | **Verified line coverage: 99.09%** |
+|  [**`change-impact-studio`**](https://github.com/drummer475-94/change-impact-studio) | **IT Support / ITSM Ops** | ITSM ticket-risk and rollback-planning lab for ServiceNow and Jira Service Management import formats. | JavaScript, HTML5, Node.js | **Verified line coverage: 97.74%** |
 
-> 📌 *Additional Operational Repositories:*
-> - 📡 [**`NetPulse`**](https://github.com/drummer475-94/NetPulse): Canonical NOC/outage-monitoring application with a diagnostics workbench; do not attribute the local prototype's coverage to the canonical app.
-> - 🌐 [**`cybersecurity-hub`**](https://github.com/drummer475-94/cybersecurity-hub): Unified portfolio portal with a **verified 97.37% content-registry check**.
+>  *Additional Operational Repositories:*
+> -  [**`NetPulse`**](https://github.com/drummer475-94/NetPulse): Canonical NOC/outage-monitoring application with a diagnostics workbench; do not attribute the local prototype's coverage to the canonical app.
+> -  [**`cybersecurity-hub`**](https://github.com/drummer475-94/cybersecurity-hub): Unified portfolio portal with a **verified 97.37% content-registry check**.
 
 ---
 
-## 🏰 Proposed SOC Home Lab Reference Architecture
+##  Proposed SOC Home Lab Reference Architecture
 
 To make an enterprise-style blue team build reproducible, I designed and documented this simulated reference architecture, its trust boundaries, telemetry flow, and detection scenarios. It is not a deployed end-to-end integration between the listed repositories.
 
@@ -112,10 +112,10 @@ graph TD
 
 ---
 
-## 📬 Role Availability
+##  Role Availability
 
-- 💼 **Open Roles**: Seeking entry-level positions in **IT Support Specialist**, **SOC Analyst Tier 1**, **IAM Analyst / Identity Specialist**, or **AI / Security Automation Engineering**.
-- 🐙 **GitHub**: [github.com/drummer475-94](https://github.com/drummer475-94)
+-  **Open Roles**: Seeking entry-level positions in **IT Support Specialist**, **SOC Analyst Tier 1**, **IAM Analyst / Identity Specialist**, or **AI / Security Automation Engineering**.
+-  **GitHub**: [github.com/drummer475-94](https://github.com/drummer475-94)
 
 ---
 *Verification evidence and framework mappings are stated per project; lab outputs are not compliance determinations.*
