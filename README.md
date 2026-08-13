@@ -18,7 +18,7 @@
 
 I build and test portfolio projects across **IT systems administration**, **SOC Tier 1 incident triage and IAM review**, and **AI-assisted security automation (MCP)**.
 
--  **IT Systems Administration**: Built tested PowerShell and Python projects for Active Directory / Entra ID identity lifecycle patterns, GPO audits, and automated ITSM rollback risk scoring.
+-  **IT Systems Administration**: Built tested PowerShell automation for Active Directory / Entra ID identity-lifecycle patterns and GPO audits, plus browser-based ITSM rollback risk scoring.
 -  **Cybersecurity Ops & IAM**: Portfolio projects demonstrate multi-source security log parsing (Windows EVTX, AWS CloudTrail, Syslog), MITRE ATT&CK mapping, legacy NIST SP 800-61 Rev. 2-style workflows, and example least-privilege review logic.
 -  **AI Agentic Workflows**: Built an MCP tool-calling security-triage lab that uses VirusTotal, AbuseIPDB, and AlienVault OTX adapters to produce structured, inspectable alert assessments.
 
@@ -38,6 +38,8 @@ I build and test portfolio projects across **IT systems administration**, **SOC 
 
 Below are six core operational lab repositories demonstrating end-to-end technical depth across IT Automation, SOC Operations, IAM Compliance, and AI Engineering:
 
+**Live browser demos:** [Portfolio Portal](https://drummer475-94.github.io/cybersecurity-hub/) · [Signal Desk](https://drummer475-94.github.io/signal-desk/) · [Access Review Lab](https://drummer475-94.github.io/access-review-lab/) · [Change Impact Studio](https://drummer475-94.github.io/change-impact-studio/) · [NetPulse](https://drummer475-94.github.io/NetPulse/)
+
 | Repository | Primary Focus | Core Architecture & Key Features | Stack & Tools | Status / Metrics |
 | :--- | :--- | :--- | :--- | :--- |
 |  [**`secops-agent-triage`**](https://github.com/drummer475-94/secops-agent-triage) | **AI Agentic Workflows / SOC Tier 1** | MCP security-triage lab that ingests alert payloads, uses threat-intelligence adapters (VirusTotal, AbuseIPDB, AlienVault OTX), and produces inspectable reasoning and structured assessments. | Python 3.11, MCP SDK, pytest | **Verified coverage: 93.81%** |
@@ -48,8 +50,8 @@ Below are six core operational lab repositories demonstrating end-to-end technic
 |  [**`change-impact-studio`**](https://github.com/drummer475-94/change-impact-studio) | **IT Support / ITSM Ops** | ITSM ticket-risk and rollback-planning lab for ServiceNow and Jira Service Management import formats. | JavaScript, HTML5, Node.js | **Verified line coverage: 97.74%** |
 
 >  *Additional Operational Repositories:*
-> -  [**`NetPulse`**](https://github.com/drummer475-94/NetPulse): Canonical NOC/outage-monitoring application with a diagnostics workbench; do not attribute the local prototype's coverage to the canonical app.
-> -  [**`cybersecurity-hub`**](https://github.com/drummer475-94/cybersecurity-hub): Unified portfolio portal with a **verified 97.37% content-registry check**.
+> -  [**`NetPulse`**](https://github.com/drummer475-94/NetPulse) ([live app](https://drummer475-94.github.io/NetPulse/)): Canonical NOC/outage-monitoring application with a browser-local diagnostics workbench and a **verified 100% line/function diagnostics-engine coverage gate**.
+> -  [**`cybersecurity-hub`**](https://github.com/drummer475-94/cybersecurity-hub) ([live portal](https://drummer475-94.github.io/cybersecurity-hub/)): Unified portfolio portal with a **verified 97.37% content-registry check**.
 
 ---
 
